@@ -122,3 +122,19 @@ This project was developed as part of my MERN Stack Development internship at **
 
 GitHub: [muqaddasmazhar200-sketch](https://github.com/muqaddasmazhar200-sketch)
 
+---
+
+## Beeta GeneX Internship Submission
+
+This repository also contains my completed projects for the Beeta GeneX Web Development Internship Program 2026–2027.
+
+### Completed Projects
+1. Portfolio Website
+2. To-Do List Application
+3. BlogSpace – Full Stack Blog Application
+
+### Technologies
+HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB.
+
+**Intern:** Muqaddas Mazhar
+
